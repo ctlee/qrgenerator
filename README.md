@@ -5,17 +5,13 @@ Generating QR codes that are both standards-compliant and editable in vector des
 
 ## Installation
 
-**pixi** (recommended):
+Clone the repository and use pixi to install it globally.
 
 ```sh
-pixi global install --channel conda-forge 'git+https://github.com/ctlee/qrgenerator'
+pixi global install --path ./qrgenerator
 ```
 
-**uv**:
-
-```sh
-uv tool install 'git+https://github.com/ctlee/qrgenerator'
-```
+You might also be able to build it using `pipx` but this is not tested.
 
 ## Usage
 
